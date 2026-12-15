@@ -2,3 +2,7 @@
 *.x
 *a.out
 *.DS_Store
+__pycache__/
+.pytest_cache/
+.venv/
+Tests/Thermodynamics/NewImplementationFixed
