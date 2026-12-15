@@ -1,0 +1,6 @@
+# Tested with Python 3.13, numpy 2.5, scipy 1.18, matplotlib 3.11, sympy 1.14, pytest 9.2
+numpy
+scipy
+matplotlib
+sympy
+pytest
